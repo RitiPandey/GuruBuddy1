@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is 15 + 23?",
+    "options": ["35", "38", "42", "40"],
+    "correct": "38"
+  },
+  {
+    "question": "Which planet is known as the 'Red Planet'?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "correct": "Mars"
+  },
+  {
+    "question": "What is the capital of France?",
+    "options": ["London", "Berlin", "Paris", "Madrid"],
+    "correct": "Paris"
+  },
+  {
+    "question": "How many sides does a triangle have?",
+    "options": ["2", "3", "4", "5"],
+    "correct": "3"
+  },
+  {
+    "question": "What is the largest ocean on Earth?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+    "correct": "Pacific Ocean"
+  },
+  {
+    "question": "Which gas do plants absorb from the atmosphere during photosynthesis?",
+    "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+    "correct": "Carbon Dioxide"
+  },
+  {
+    "question": "What is 8 × 7?",
+    "options": ["54", "56", "58", "52"],
+    "correct": "56"
+  },
+  {
+    "question": "Who wrote 'Romeo and Juliet'?",
+    "options": ["Charles Dickens", "William Shakespeare", "Jane Austen", "Mark Twain"],
+    "correct": "William Shakespeare"
+  },
+  {
+    "question": "What is the smallest prime number?",
+    "options": ["0", "1", "2", "3"],
+    "correct": "2"
+  },
+  {
+    "question": "Which continent is Egypt located in?",
+    "options": ["Asia", "Europe", "Africa", "Australia"],
+    "correct": "Africa"
+  }
+]
